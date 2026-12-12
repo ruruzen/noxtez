@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <title>Noxtez</title>
 <meta name="description" content="Stories, ideas and notes from Rux.">
-<meta name="theme-color" content="#F5EFE3" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0E1017" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ECEDF0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#08090B" media="(prefers-color-scheme: dark)">
 <meta name="mobile-web-app-capable" content="yes">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
@@ -16,9 +17,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Newsreader:opsz,wght@6..72,400..600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F5EFE3;--sf:#FFFAF0;--ink:#1D1B16;--mu:#6E6859;--ln:#E4DAC6;--ac:#2B3BFF;--ac2:#ECE8FB;--ok:#12805C;--bad:#C93B3B;--r:14px;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0E1017;--sf:#161923;--ink:#ECEEF5;--mu:#989CB0;--ln:#262A38;--ac:#7C8BFF;--ac2:#20244A;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#0E1017;--sf:#161923;--ink:#ECEEF5;--mu:#989CB0;--ln:#262A38;--ac:#7C8BFF;--ac2:#20244A;color-scheme:dark}
+:root{--bg:#ECEDF0;--sf:#F8F8FA;--ink:#15161A;--mu:#666A75;--ln:#D8DADF;--ac:#2B3BFF;--ac2:#E3E5FA;--ok:#12805C;--bad:#C93B3B;--r:14px;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#08090B;--sf:#111216;--ink:#F1F2F5;--mu:#9A9CA6;--ln:#23252B;--ac:#7C8BFF;--ac2:#1A1D3A;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#08090B;--sf:#111216;--ink:#F1F2F5;--mu:#9A9CA6;--ln:#23252B;--ac:#7C8BFF;--ac2:#1A1D3A;color-scheme:dark}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Bricolage Grotesque",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -146,6 +147,10 @@ label{font-size:.85rem;color:var(--mu);font-weight:500}
 .cmt.sub{background:transparent}
 .deal[data-act]{cursor:pointer;transition:transform .15s,border-color .15s}
 .deal[data-act]:hover{transform:translateY(-2px);border-color:var(--ac)}
+.replies[hidden]{display:none}
+nav{margin-right:-12px}
+.dbadge{justify-self:start;padding:3px 10px;border-radius:99px;background:var(--ac);color:#fff;font-size:.72rem;font-weight:700}
+.mt{position:absolute;left:12px;bottom:12px;z-index:3;width:38px;height:38px;border-radius:50%;border:0;background:#000a;color:#fff;cursor:pointer;display:none;place-items:center}
 </style>
 </head>
 <body>
